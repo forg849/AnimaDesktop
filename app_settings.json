@@ -1,0 +1,12 @@
+{
+  "theme": "dark",
+  "default_opacity": 2.0,
+  "default_volume": 1.0,
+  "click_through": false,
+  "always_on_top": true,
+  "start_with_windows": false,
+  "minimize_to_tray": true,
+  "close_to_tray": true,
+  "fps_limit": 60,
+  "language": "en"
+}
